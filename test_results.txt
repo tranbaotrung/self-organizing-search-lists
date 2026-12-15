@@ -1,0 +1,69 @@
+=== TEST 1: Small hand-traceable example (list 1 2 3 4 5; queries 4, 4, 5, 2) ===
+  Static: start [1 2 3 4 5]
+    search 4: 4 comparisons -> [1 2 3 4 5]
+    search 4: 4 comparisons -> [1 2 3 4 5]
+    search 5: 5 comparisons -> [1 2 3 4 5]
+    search 2: 2 comparisons -> [1 2 3 4 5]
+    total = 15
+  MoveToFront: start [1 2 3 4 5]
+    search 4: 4 comparisons -> [4 1 2 3 5]
+    search 4: 1 comparisons -> [4 1 2 3 5]
+    search 5: 5 comparisons -> [5 4 1 2 3]
+    search 2: 4 comparisons -> [2 5 4 1 3]
+    total = 14
+  Transpose: start [1 2 3 4 5]
+    search 4: 4 comparisons -> [1 2 4 3 5]
+    search 4: 3 comparisons -> [1 4 2 3 5]
+    search 5: 5 comparisons -> [1 4 2 5 3]
+    search 2: 3 comparisons -> [1 2 4 5 3]
+    total = 15
+  [PASS] Static: total 15, list unchanged (matches hand trace)
+  [PASS] Move-To-Front: total 14, final list 2 5 4 1 3 (matches hand trace)
+  [PASS] Transpose: total 15, final list 1 2 4 5 3 (matches hand trace)
+
+=== TEST 2: Edge cases ===
+  [PASS] Empty list: search finds nothing with 0 comparisons
+  [PASS] Empty list: delete returns false
+  [PASS] Single element: found with 1 comparison, list unchanged
+  [PASS] Single element: delete empties the list
+  [PASS] All-duplicate inserts: first is accepted, 4 repeats are rejected, size stays 1
+  [PASS] Delete head keeps links consistent
+  [PASS] Delete tail keeps links consistent
+  [PASS] Delete middle keeps links consistent
+  [PASS] Delete missing key returns false and changes nothing
+  [PASS] Search for a missing key costs the full list length
+  [PASS] Adversarial cyclic access: Static costs (N+1)/2 per search
+  [PASS] Adversarial cyclic access: Move-To-Front is nearly twice as slow as Static
+  [PASS] Adversarial cyclic access: Transpose stays close to Static
+
+=== TEST 3: Large-scale skewed workload (N=1000, 80% of queries hit 200 hot items) ===
+  Static: last-half average = 503.005
+  MoveToFront: last-half average = 234.386
+  Transpose: last-half average = 202.263
+  [PASS] Static matches (N+1)/2 within 2%
+  [PASS] Move-To-Front matches the Rivest formula within 2%
+  [PASS] Move-To-Front is much cheaper than Static on skewed input
+  [PASS] Transpose is cheaper than Static on skewed input
+  [PASS] Lists keep all N keys and consistent links after 400,000 reorganizations
+
+=== TEST 4: Uniform workload gives no advantage ===
+  [PASS] Static stays near (N+1)/2 when there is no skew
+  [PASS] MoveToFront stays near (N+1)/2 when there is no skew
+  [PASS] Transpose stays near (N+1)/2 when there is no skew
+
+=== TEST 5: Static baseline counts comparisons and never reorders ===
+  [PASS] Search 4 in 1 2 3 4 5 costs 4 comparisons
+  [PASS] List is unchanged after a successful search
+  [PASS] Search for the head costs 1 comparison
+  [PASS] Search for a missing key costs 5 comparisons
+  [PASS] Statistics: 3 searches, 10 comparisons in total
+  [PASS] Average comparisons per search = 10 / 3
+
+=== TEST 6: Workload generator ===
+  [PASS] Shuffled keys are a permutation of 0..N-1
+  [PASS] Shuffled keys are not left in sorted order
+  [PASS] Every generated query is a valid key
+  [PASS] About 80% of queries hit the 200 hot keys
+  [PASS] Same seed gives the same sequence
+
+Result: 35 passed, 0 failed

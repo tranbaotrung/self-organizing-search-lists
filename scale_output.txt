@@ -1,0 +1,6 @@
+Stationary skewed 80/20 workload; seed=20261215
+n,queries,static_avg,mtf_avg,transpose_avg
+1000,20000,507.524,243.028,485.184
+10000,20000,5043.849,2668.275,5041.589
+100000,20000,50131.758,41714.049,50131.535
+Saved scale_results.csv

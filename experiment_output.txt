@@ -1,0 +1,35 @@
+N = 1000, hot items = 200, hot traffic = 80%, queries = 200000
+
+Theory (expected comparisons per search):
+  Static, random order     : 500.50
+  Optimal static (sorted)  : 200.50
+  Move-To-Front (Rivest)   : 235.79
+  Transpose                : between optimal and Move-To-Front (Rivest, 1976)
+
+Scenario 1: skewed 80/20 workload
+  Strategy           Overall     Last half
+  Static              502.24        501.56
+  MoveToFront         236.51        236.46
+  Transpose           334.58        264.15
+  -> wrote cost_over_time.csv
+
+Scenario 2: uniform workload (no skew)
+  Strategy           Overall     Last half
+  Static              501.29        500.79
+  MoveToFront         501.53        501.44
+  Transpose           501.27        500.78
+  theory for all strategies: 500.50
+
+Scenario 3: adversarial cyclic access (1,2,...,N,1,2,...)
+  Strategy           Overall     Last half
+  Static              500.50        500.50
+  MoveToFront         997.50       1000.00
+  Transpose           500.60        500.65
+  Move-To-Front theory: about 1000 per search; static: 500.50
+
+Scenario 4: long run, skewed 80/20, 2,000,000 queries
+  Strategy           Overall     Last half
+  Static              502.35        502.45
+  MoveToFront         235.55        235.44
+  Transpose           213.85        200.29
+  -> wrote cost_long_run.csv
