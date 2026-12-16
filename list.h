@@ -86,17 +86,6 @@ public:
         return true;
     }
 
-    // Fast initialization helper: caller must guarantee that key is unique.
-    // Unlike insert(), this does not scan the list for duplicates.
-    void appendUnique(int key) {
-        Node* node = new Node(key);
-        node->prev = tail;
-        if (tail != 0) tail->next = node;
-        else head = node;
-        tail = node;
-        count++;
-    }
-
     bool remove(int key) {
         int c;
         Node* node = findNode(key, c);
