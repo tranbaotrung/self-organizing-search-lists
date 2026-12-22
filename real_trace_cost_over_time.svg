@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+  text { font-family: "Segoe UI", Arial, sans-serif; fill: #222222; }
+  .title { font-size: 18px; font-weight: 700; }
+  .subtitle { font-size: 12px; fill: #555555; }
+  .axis-label { font-size: 13px; font-weight: 600; }
+  .tick { font-size: 11px; fill: #444444; }
+  .legend { font-size: 12px; }
+</style>
+<text x="480.0" y="26" text-anchor="middle" class="title">Learned Search Cost Over Time — Public Apache HTTP Access Trace</text>
+<text x="480.0" y="45" text-anchor="middle" class="subtitle">n = 1,212 unique resources · 9,091 GET 200 queries · 250-query windows (Elastic Examples Apache Log, Apache 2.0)</text>
+<line x1="80" y1="445.0" x2="920" y2="445.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="449.0" text-anchor="end" class="tick">0</text>
+<line x1="80" y1="380.8" x2="920" y2="380.8" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="384.8" text-anchor="end" class="tick">117</text>
+<line x1="80" y1="316.7" x2="920" y2="316.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="320.7" text-anchor="end" class="tick">233</text>
+<line x1="80" y1="252.5" x2="920" y2="252.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="256.5" text-anchor="end" class="tick">350</text>
+<line x1="80" y1="188.3" x2="920" y2="188.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="192.3" text-anchor="end" class="tick">467</text>
+<line x1="80" y1="124.2" x2="920" y2="124.2" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="128.2" text-anchor="end" class="tick">583</text>
+<line x1="80" y1="60.0" x2="920" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="64.0" text-anchor="end" class="tick">700</text>
+<line x1="80.0" y1="60" x2="80.0" y2="445" stroke="#f1f5f9" stroke-width="1"/>
+<text x="80.0" y="465" text-anchor="middle" class="tick">0</text>
+<line x1="173.3" y1="60" x2="173.3" y2="445" stroke="#f1f5f9" stroke-width="1"/>
+<text x="173.3" y="465" text-anchor="middle" class="tick">1,000</text>
+<line x1="266.7" y1="60" x2="266.7" y2="445" stroke="#f1f5f9" stroke-width="1"/>
+<text x="266.7" y="465" text-anchor="middle" class="tick">2,000</text>
+<line x1="360.0" y1="60" x2="360.0" y2="445" stroke="#f1f5f9" stroke-width="1"/>
+<text x="360.0" y="465" text-anchor="middle" class="tick">3,000</text>
+<line x1="453.3" y1="60" x2="453.3" y2="445" stroke="#f1f5f9" stroke-width="1"/>
+<text x="453.3" y="465" text-anchor="middle" class="tick">4,000</text>
+<line x1="546.7" y1="60" x2="546.7" y2="445" stroke="#f1f5f9" stroke-width="1"/>
+<text x="546.7" y="465" text-anchor="middle" class="tick">5,000</text>
+<line x1="640.0" y1="60" x2="640.0" y2="445" stroke="#f1f5f9" stroke-width="1"/>
+<text x="640.0" y="465" text-anchor="middle" class="tick">6,000</text>
+<line x1="733.3" y1="60" x2="733.3" y2="445" stroke="#f1f5f9" stroke-width="1"/>
+<text x="733.3" y="465" text-anchor="middle" class="tick">7,000</text>
+<line x1="826.7" y1="60" x2="826.7" y2="445" stroke="#f1f5f9" stroke-width="1"/>
+<text x="826.7" y="465" text-anchor="middle" class="tick">8,000</text>
+<line x1="920.0" y1="60" x2="920.0" y2="445" stroke="#f1f5f9" stroke-width="1"/>
+<text x="920.0" y="465" text-anchor="middle" class="tick">9,000</text>
+<rect x="80" y="60" width="840" height="385" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+<polyline fill="none" stroke="#64748b" stroke-width="2.2"  points="103.3,105.1 126.7,105.7 150.0,104.8 173.3,105.6 196.7,101.9 220.0,107.7 243.3,91.1 266.7,88.2 290.0,112.2 313.3,99.0 336.7,95.0 360.0,94.2 383.3,98.8 406.7,100.1 430.0,114.6 453.3,107.4 476.7,104.0 500.0,119.8 523.3,102.4 546.7,102.3 570.0,108.0 593.3,114.8 616.7,110.1 640.0,103.8 663.3,96.8 686.7,107.1 710.0,106.7 733.3,106.9 756.7,107.4 780.0,107.6 803.3,88.6 826.7,96.6 850.0,96.3 873.3,101.5 896.7,111.2 920.0,108.7"/>
+<polyline fill="none" stroke="#d97706" stroke-width="2.2"  points="103.3,107.9 126.7,108.9 150.0,114.5 173.3,120.4 196.7,119.5 220.0,131.0 243.3,109.9 266.7,119.3 290.0,151.8 313.3,134.3 336.7,144.3 360.0,146.7 383.3,146.5 406.7,176.0 430.0,154.3 453.3,172.5 476.7,168.7 500.0,183.7 523.3,175.2 546.7,157.9 570.0,214.6 593.3,189.0 616.7,222.8 640.0,202.2 663.3,190.3 686.7,188.3 710.0,158.0 733.3,193.5 756.7,261.5 780.0,266.5 803.3,195.2 826.7,181.1 850.0,240.9 873.3,228.3 896.7,216.6 920.0,245.6"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.6"  points="103.3,295.3 126.7,248.3 150.0,344.3 173.3,363.0 196.7,316.7 220.0,346.5 243.3,210.3 266.7,306.4 290.0,356.5 313.3,317.8 336.7,337.9 360.0,341.6 383.3,345.8 406.7,397.8 430.0,382.5 453.3,367.4 476.7,298.3 500.0,315.2 523.3,339.9 546.7,306.0 570.0,395.7 593.3,298.3 616.7,354.9 640.0,376.7 663.3,296.7 686.7,394.8 710.0,193.5 733.3,243.4 756.7,361.2 780.0,396.3 803.3,347.3 826.7,342.5 850.0,344.4 873.3,306.9 896.7,340.6 920.0,325.4"/>
+<polyline fill="none" stroke="#16a34a" stroke-width="2.0" stroke-dasharray="6,4" points="103.3,390.0 126.7,383.4 150.0,382.0 173.3,401.9 196.7,399.3 220.0,386.7 243.3,277.0 266.7,356.5 290.0,389.8 313.3,372.1 336.7,375.8 360.0,378.3 383.3,405.1 406.7,409.1 430.0,403.9 453.3,396.0 476.7,337.0 500.0,390.0 523.3,370.4 546.7,350.5 570.0,415.1 593.3,338.0 616.7,391.0 640.0,408.9 663.3,366.1 686.7,409.0 710.0,241.7 733.3,340.1 756.7,398.8 780.0,408.6 803.3,388.2 826.7,364.7 850.0,372.0 873.3,339.9 896.7,388.9 920.0,387.0"/>
+<text x="500.0" y="498" text-anchor="middle" class="axis-label">Cumulative Searches Processed</text>
+<text x="22" y="252.5" text-anchor="middle" transform="rotate(-90 22 252.5)" class="axis-label">Average Comparisons per Search (250-query window)</text>
+<rect x="675" y="74" width="232" height="96" rx="6" fill="#ffffff" fill-opacity="0.93" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="687" y1="90" x2="713" y2="90" stroke="#64748b" stroke-width="2.2" />
+<text x="721" y="94" class="legend">Static (random init)</text>
+<line x1="687" y1="111" x2="713" y2="111" stroke="#d97706" stroke-width="2.2" />
+<text x="721" y="115" class="legend">Transpose</text>
+<line x1="687" y1="132" x2="713" y2="132" stroke="#2563eb" stroke-width="2.6" />
+<text x="721" y="136" class="legend">Move-To-Front (MTF)</text>
+<line x1="687" y1="153" x2="713" y2="153" stroke="#16a34a" stroke-width="2.0" stroke-dasharray="6,4"/>
+<text x="721" y="157" class="legend">OPT_static (offline optimal)</text>
+</svg>

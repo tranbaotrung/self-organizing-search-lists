@@ -1,0 +1,22 @@
+Public Apache HTTP Access Trace Experiment
+Trace file: data/apache_trace_queries.txt
+Unique resources (n): 1212, Total queries (q): 9091, Window: 250, Initial-order seed: 20261222
+
+Overall average comparisons per search:
+  Static (random init):  620.576
+  Move-To-Front (MTF):   210.162  (66.13% reduction vs Static)
+  Transpose:             493.354  (20.50% reduction vs Static)
+  OPT_static (offline):  126.399
+
+Quantitative Claim Verification (Sleator-Tarjan 1985 / Bentley-McGeoch 1985):
+  MTF / OPT_static ratio:       1.6627  [PASS: <= 2.0000]
+  Transpose / OPT_static ratio: 3.9031
+
+Learning Curve (First 1000 vs Last 1000 queries):
+  Static:     617.649 -> 616.599
+  MTF:        240.477 -> 211.028
+  Transpose:  603.750 -> 389.768
+  OPT_static: 101.224 -> 130.495
+
+Saved real_trace_cost_over_time.csv
+Saved real_trace_cost_over_time.svg
