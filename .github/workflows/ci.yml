@@ -1,0 +1,32 @@
+name: Build and Verify Self-Organizing Search Lists
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check compiler version
+        run: g++ --version
+
+      - name: Compile all C++ targets with warnings enabled
+        run: |
+          g++ -std=c++11 -O2 -Wall -Wextra tests.cpp -o tests
+          g++ -std=c++11 -O2 -Wall -Wextra experiment.cpp -o experiment
+          g++ -std=c++11 -O2 -Wall -Wextra trace_experiment.cpp -o trace_experiment
+          g++ -std=c++11 -O2 -Wall -Wextra scale_experiment.cpp -o scale_experiment
+          g++ -std=c++11 -O2 -Wall -Wextra real_trace_experiment.cpp -o real_trace_experiment
+
+      - name: Run unit and integration test suite (35 tests)
+        run: ./tests
+
+      - name: Run public Apache HTTP access trace experiment
+        run: ./real_trace_experiment data/apache_trace_queries.txt 250
