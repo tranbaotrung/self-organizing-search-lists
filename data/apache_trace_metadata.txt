@@ -1,0 +1,27 @@
+Public Access Trace Metadata
+============================
+Source: Elastic Examples — Apache HTTP Access Logs (Apache 2.0 License)
+URL: https://github.com/elastic/examples/blob/master/Common%20Data%20Formats/apache_logs/apache_logs
+Privacy: Client IPs, referrers, and User-Agent fields were stripped during preprocessing.
+Filter: HTTP method == GET and HTTP status == 200; query strings stripped.
+Mapping: Distinct normalized URL paths mapped to integer IDs 0..n-1 by first appearance.
+
+Total raw log lines:        10000
+Valid HTTP log lines:       10000
+Filtered GET 200 queries:   9091
+Unique resources (n):       1212
+Singleton resources (f=1):  642 (52.97% of keys)
+Top 10% keys (121) share:  6948/9091 (76.43% of queries)
+Top 20% keys (242) share:  7580/9091 (83.38% of queries)
+
+Top 10 Most Requested Resources (anonymized key -> count, share, path):
+  key=  22 | count= 789 ( 8.68%) | /favicon.ico
+  key=  30 | count= 572 ( 6.29%) | /
+  key=  25 | count= 532 ( 5.85%) | /style2.css
+  key=  24 | count= 528 ( 5.81%) | /reset.css
+  key=  26 | count= 519 ( 5.71%) | /images/jordan-80.png
+  key=  27 | count= 506 ( 5.57%) | /images/web/2009/banner.png
+  key=  29 | count= 489 ( 5.38%) | /blog/tags/puppet
+  key=  31 | count= 219 ( 2.41%) | /projects/xdotool/
+  key=  49 | count= 180 ( 1.98%) | /robots.txt
+  key=  93 | count= 147 ( 1.62%) | /projects/xdotool/xdotool.xhtml

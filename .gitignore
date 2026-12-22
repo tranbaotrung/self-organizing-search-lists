@@ -2,4 +2,6 @@
 /experiment
 /scale_experiment
 /trace_experiment
+/real_trace_experiment
 *.exe
+data/apache_logs_raw.txt
