@@ -1,4 +1,4 @@
-# Self-Organizing Search Lists — Final Round (Topic 910)
+# Self-Organizing Search Lists — Final Round 
 
 **Student:** Trần Nguyễn Bảo Trung (MSSV: `25110070`)  
 **Course:** Data Structures and Algorithms (`DASA240179E_01FIE`) — HCMUTE  
