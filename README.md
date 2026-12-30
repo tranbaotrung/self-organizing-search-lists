@@ -13,7 +13,7 @@ C++11 project comparing three sequential-search list strategies:
 
 ---
 
-## Per-File Attribution (Round 1 vs. Week 2 vs. Week 3)
+## Per-File Attribution (Round 1 vs. Week 2 vs. Week 3 vs. Week 4)
 
 Verified by SHA-256 comparison against the Round 1 repository (`khanggia1122-bot/Self-Organizing-Search-Lists-`):
 
@@ -26,16 +26,17 @@ Verified by SHA-256 comparison against the Round 1 repository (`khanggia1122-bot
 | `list.h` | Round 1 (`25110029`) + Week 2 (`25110070`) | Modified in Week 2: added `appendUnique(int key)` (11 lines) for O(1) initialization on known-unique keys |
 | `trace_experiment.cpp` | Week 2 (`25110070`) | Added: 4-phase synthetic access trace experiment (200,000 queries) |
 | `scale_experiment.cpp` | Week 2 (`25110070`) | Added: preliminary scale experiment (`n = 1k, 10k, 100k`) |
-| `HAND_TRACE.md`, `SCALE_AND_TRACE_PLAN.md`, `SELF_EXPLANATION.md`, `WEEK1_SUPPLEMENT.md`, `WEEK2_REPORT.md`, `REPOSITORY_SETUP.md` | Week 2 (`25110070`) | Added: documentation, hand-trace, theory, and Week 2 report |
+| `HAND_TRACE.md`, `SCALE_AND_TRACE_PLAN.md`, `WEEK1_SUPPLEMENT.md`, `WEEK2_REPORT.md`, `REPOSITORY_SETUP.md` | Week 2 (`25110070`) | Added: documentation, hand-trace, theory, and Week 2 report |
 | `test_results.txt`, `experiment_output.txt`, `scale_output.txt`, `trace_output.txt`, `*.csv`, `trace_cost_over_time.png`, `scale_results.png` | Week 2 (`25110070`) | Added: Week 2 experimental outputs and plots |
 | `run_all.bat`, `run_all.sh`, `.gitignore` | Week 2 (`25110070`) | Added: build/run helper scripts and ignore rules |
-| `README.md`, `DEVELOPMENT_LOG.md` | Week 2–3 (`25110070`) | Updated in Week 3: explicit per-file attribution table and week-by-week development log |
 | `scripts/preprocess_apache_trace.py`, `data/apache_trace_queries.txt`, `data/apache_trace_metadata.txt` | Week 3 (`25110070`) | Added: public Apache HTTP access log preprocessing pipeline and anonymized trace (`n = 1,212`, `q = 9,091`) |
 | `real_trace_experiment.cpp`, `scripts/run_and_plot_real_trace.py`, `real_trace_cost_over_time.csv`, `real_trace_output.txt`, `real_trace_cost_over_time.svg` | Week 3 (`25110070`) | Added: real public trace experiment, `OPT_static` competitive-ratio verification, and learned cost curve plot |
 | `.github/workflows/ci.yml` | Week 3 (`25110070`) | Added: GitHub Actions CI to compile and execute all tests and experiments on `ubuntu-latest` |
-| `WEEK3_REPORT.md`, `AI_USAGE_LOG.md` | Week 3 (`25110070`) | Added/Updated: Week 3 report (with working hours) and transparent AI usage log |
+| `WEEK3_REPORT.md` | Week 3 (`25110070`) | Added: Week 3 report with working hours |
+| `FINAL_REPORT.md`, `DEFENSE_SLIDES.md`, `ORAL_DEFENSE_GUIDE.md`, `WEEK4_REPORT.md` | Week 4 (`25110070`) | Added: comprehensive final project report, oral defense slides, live code/proof Q&A guide, and Week 4 report |
+| `README.md`, `DEVELOPMENT_LOG.md`, `SELF_EXPLANATION.md`, `AI_USAGE_LOG.md` | Weeks 2–4 (`25110070`) | Iteratively updated through Week 4 with complete attribution, dated development log, final self-explanation, and full AI usage log |
 
-See [DEVELOPMENT_LOG.md](DEVELOPMENT_LOG.md) for the chronological history across Round 1 and Weeks 1–3.
+See [FINAL_REPORT.md](FINAL_REPORT.md) for the consolidated final project report and [DEVELOPMENT_LOG.md](DEVELOPMENT_LOG.md) for the chronological history across Round 1 and Weeks 1–4.
 
 ---
 

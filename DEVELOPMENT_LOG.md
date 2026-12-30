@@ -4,7 +4,7 @@
 **Course:** Data Structures and Algorithms (`DASA240179E_01FIE`)  
 **Supervisor:** Huỳnh Xuân Phụng
 
-This log records the chronological progression of the codebase from Round 1 through the Final Round (Weeks 1–3), including explicit separation of inherited files versus new work.
+This log records the chronological progression of the codebase from Round 1 through the Final Round (Weeks 1–4), including explicit separation of inherited files versus new work and dated working entries.
 
 ---
 
@@ -55,3 +55,17 @@ All Week 3 changes are committed incrementally in logical steps (no bulk upload)
 3. **Real-trace experiment & Sleator-Tarjan verification:** Implemented `real_trace_experiment.cpp` (plus exact Python mirror and SVG plotter `scripts/run_and_plot_real_trace.py`) comparing Static (`620.576`), MTF (`210.162`, `-66.13%`), Transpose (`493.354`, `-20.50%`), and offline `OPT_static` (`126.399`). Verified `MTF / OPT_static = 1.6627 <= 2.0` and generated `real_trace_cost_over_time.svg`.
 4. **Build & CI verification:** Compiled all 5 C++ targets (`tests.cpp`, `experiment.cpp`, `trace_experiment.cpp`, `scale_experiment.cpp`, `real_trace_experiment.cpp`) locally with `g++ -std=c++11 -O2 -Wall -Wextra` (0 errors, 0 warnings). Added `.github/workflows/ci.yml` so GitHub Actions executes `./tests` and `./real_trace_experiment` on `ubuntu-latest` on every push (providing public Linux terminal logs even when Windows Smart App Control blocks unsigned local `.exe` binaries).
 5. **Week 3 Report & AI Usage Log:** Completed `WEEK3_REPORT.md` (including working hours breakdown and Week 1–3 continuity) and updated `AI_USAGE_LOG.md`.
+
+6. **Minor follow-up commit (`2c371a8`, Dec 22, 2026 10:33 +07:00):** Fixed title formatting in `README.md` directly on GitHub after pushing the 5 Week 3 commits (`d80a7f7`, `a481509`, `e664178`, `24f659a`, `0b6b719`).
+- **Supervisor feedback (approved with Week 4 guidance):**
+  1. Finalize the comprehensive final project report matching all topic deliverables and prepare for oral defense (following Section 10 of `WEEK3_REPORT.md`).
+  2. Record even minor commits such as `2c371a8` in the report for a complete history.
+  3. Record working dates in `DEVELOPMENT_LOG.md` and commit/push steadily rather than batching everything at a single timestamp.
+
+---
+
+## Week 4 (Dec 29 – Dec 31, 2026) — Final Report Consolidation & Oral Defense Readiness
+
+- **Dec 29, 2026 (2.0 hours):** Reviewed all supervisor comments across Weeks 1–3, audited every deliverable against the Topic 910 brief, and verified all numerical results across `experiment_output.txt`, `real_trace_output.txt`, `trace_output.txt`, and `scale_output.txt`.
+- **Dec 30, 2026 (2.5 hours):** Drafted the consolidated final report structure (`FINAL_REPORT.md`), updated `SELF_EXPLANATION.md` to replace the outdated Week 2 synthetic-only note with Week 3–4 real-trace and scale-vs-warmup analysis, and prepared the oral defense slide deck outline (`DEFENSE_SLIDES.md`) and live walkthrough/Q&A guide (`ORAL_DEFENSE_GUIDE.md`).
+- **Dec 31, 2026 (2.0 hours):** Synced local `main` with `origin/main` (`2c371a8`), finalized `SELF_EXPLANATION.md`, `FINAL_REPORT.md`, `DEFENSE_SLIDES.md`, `ORAL_DEFENSE_GUIDE.md`, `WEEK4_REPORT.md`, `README.md`, `DEVELOPMENT_LOG.md`, and `AI_USAGE_LOG.md`, re-verified compilation of all 5 C++ targets (`-std=c++11 -O2 -Wall -Wextra`), and committed changes incrementally for GitHub Actions CI verification.
